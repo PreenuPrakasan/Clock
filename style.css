@@ -1,0 +1,15 @@
+*{
+    background-color: black;
+    overflow: hidden;
+}
+.dclock{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.dclock h1{
+    font-size: 90px;
+    color: yellowgreen;
+    
+}
